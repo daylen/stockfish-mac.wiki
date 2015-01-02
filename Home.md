@@ -1,1 +1,3 @@
-Welcome to the stockfish-mac wiki!
+Welcome to the Stockfish for Mac wiki!
+
+- [User Guide](https://github.com/daylen/stockfish-mac/wiki/User-Guide)
