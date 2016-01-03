@@ -55,5 +55,4 @@ Access preferences using **Stockfish > Preferences**.
 Here are some links. These sites are not affiliated with Stockfish.
 
 - http://oics.olympuschess.com/tracker/index.php
-- http://olympuschess.com/egtb/sbases/
 - http://tablebase.sesse.net/syzygy/
